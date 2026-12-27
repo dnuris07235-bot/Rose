@@ -28,9 +28,9 @@ b{color:#ff6b9d;font-weight:500}em{color:#6cb6ff;font-style:normal}u{color:#e5a9
 <pre><div style="--d:1"><b>def</b> <em>render</em>(screen, t):</div><div style="--d:2">    bloom = <em>ease</em>(t / <u>5.0</u>)</div><div style="--d:3">    <b>for</b> petal <b>in</b> rose(bloom):</div><div style="--d:4">        <b>for</b> x, y, z <b>in</b> petal:</div><div style="--d:5">            screen.<em>put</em>(x, y, z)</div><div style="--d:6">    screen.<em>fill</em>(<s>"для*тебя"</s>)</div></pre>
 </div>
 <script>
-const WORDS='v*love*';
+const WORDS='В';
 const DIM=WORDS.replaceAll('*',':');
-const COLORS=['#4a0826','#7a0d3d','#ad1456','#e0196c','#ff3f93','#ff9ac6','#fff2f8'];
+const COLORS=['#24020f','#3d051c','#5a082b','#7c0c3b','#a3114f','#c92d6c','#e87aa8'];
 const cv=document.getElementById('c'),g=cv.getContext('2d'),gl=document.getElementById('glow'),gg=gl.getContext('2d');
 const win=document.getElementById('win');
 const TAU=Math.PI*2,clamp=v=>v<0?0:v>1?1:v,ease=v=>(v=clamp(v))*v*(3-2*v);
